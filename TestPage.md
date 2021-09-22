@@ -2,5 +2,6 @@
 
 Or maybe not?
 
-[link to Google!](http://google.com)
-[link to home](Home.md)
+* [link to Google!](http://google.com)
+* [link to home](Home)
+* [link to other page](Other Page)
